@@ -1,7 +1,17 @@
 # Tiny Checkers
 
-An original English draughts engine for Python 3.13 and the Make.fun tiny-checkers event. It takes positions and legal moves from the match environment and sends one legal move per request.
+[![make.fun · tiny-checkers-01-run-20261201](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/tonive/tiny-checkers-01-run-20261201/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/tonive/tiny-checkers-01-run-20261201/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 
-The search uses 64-bit boards, iterative deepening, alpha-beta pruning and a transposition table. It searches compulsory captures to a quiet position, handles crowning and both draw limits, and uses a fixed node budget per decision. The evaluation weighs material, king activity, central control, advancement and endgame pressure.
+An original English draughts engine for Python 3.13. Its 64-bit board search uses iterative deepening, alpha-beta pruning and a transposition table. It extends compulsory captures and uses a fixed node budget per decision.
 
-`main.py` is a self-contained Make.fun packed entrypoint. It uses the Python standard library and reads no companion files. The engine needs only `MAKEFUN_ENV_URL` and does not call any model or external service.
+## Run it
+
+Set MAKEFUN_ENV_URL to the match environment URL, then run the self-contained entrypoint.
+
+~~~sh
+python3.13 -P -s main.py
+~~~
+
+[Make.fun competition](https://make.fun/bounty/tiny-checkers-01-run-20261201)
